@@ -1,0 +1,16 @@
+# Angola Newspaper Agent – Python dependencies
+
+# Web scraping (headless browser)
+playwright>=1.44.0
+
+# Scheduling
+APScheduler>=3.10.4
+
+# OpenAI (GPT-4o vision – OCR + translation)
+openai>=1.30.0
+
+# Google Gemini (alternative backend)
+google-generativeai>=0.7.0
+Pillow>=10.0.0          # required by google-generativeai for image input
+
+# Standard library modules used: smtplib, email, json, re, asyncio – no extra installs needed
